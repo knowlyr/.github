@@ -23,4 +23,4 @@
 | [data-label](https://github.com/knowlyr/data-label) | [介绍](https://knowlyr.com/opensource/data-label.html) | 数据标注框架，支持 LLM 预标注、标注一致性分析和离线 HTML 标注界面。 |
 | [data-check](https://github.com/knowlyr/data-check) | [介绍](https://knowlyr.com/opensource/data-check.html) | 用可组合规则检查 LLM 数据质量，支持异常检测和自动修复。 |
 | [knowlyr-theme](https://github.com/knowlyr/knowlyr-theme) | — | VS Code 配色主题，提供浅色和深色两种模式。 |
-| [ai-dataset-radar](https://github.com/liuxiaotong/ai-dataset-radar) | [介绍](https://knowlyr.com/opensource/ai-dataset-radar.html) | 从多个来源增量跟踪 AI 训练数据领域的动态，并检测异常变化。 |
+| [ai-dataset-radar](https://github.com/knowlyr/ai-dataset-radar) | [介绍](https://knowlyr.com/opensource/ai-dataset-radar.html) | 从多个来源增量跟踪 AI 训练数据领域的动态，并检测异常变化。 |
