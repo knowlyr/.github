@@ -1,5 +1,7 @@
 # .github
 
+This repository contains the default community configuration for the [Knowlyr（集识光年）](https://knowlyr.com/en/) GitHub organization.
+
 [Knowlyr（集识光年）](https://knowlyr.com) GitHub 组织的默认社区配置仓库：
 
 - 组织主页：[`profile/README.md`](profile/README.md)

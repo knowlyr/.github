@@ -1,26 +1,51 @@
-# Knowlyr（集识光年）
+# Knowlyr
 
-[Knowlyr（集识光年）](https://knowlyr.com) 预测数据半衰期，将真实企业数据与工作流转化为出处可查的 Rubric、隔离强化学习训练环境与组织上下文系统。[Seven Eighths Lab（八分之七实验室）](https://knowlyrlab.com) 是 Knowlyr 旗下的研究机构，研究如何把企业真实的软件、系统与工作流转化为可复现的评测基准与强化学习环境。
+> **Execution trends to zero; judgment remains.**  
+> *Pro-human in the AI era* — Human judgment infrastructure for frontier AI labs and real enterprises.
 
-## 公开研究与在线沙箱
+[Knowlyr](https://knowlyr.com/en/) forecasts benchmark saturation half-life and turns real enterprise data and specialist workflows into provenance-backed rubrics, isolated RL training environments (compatible with **Harbor**, **OpenEnv**, **NeMo Gym**, and **Verifiers**), private frontier evaluations, and organizational context (**Silt**).  
+[Seven Eighths Lab](https://knowlyrlab.com/en.html) is Knowlyr's independent research arm, focused on translating the underwater seven-eighths of enterprise software, systems, and expert workflows into reproducible benchmarks and verifiable environments.
 
-- [Half-Life Observatory（半衰期观测台）](https://knowlyr.com/insights/)：追踪前沿评测的饱和半衰期、开源数据集动态与人类判断基础设施研究。
-- [Methodology（方法论）](https://knowlyr.com/insights/methodology/)：说明观测台的数据来源和计算方法。
-- [Legal Environment（法律环境）](https://knowlyr.com/envs/legal/)：在浏览器中模拟律师的工作电脑，跨消息、邮箱和卷宗查找线索，并对照 AI 的处理过程。
-- [Rubric & Verification Engine Sandbox（评分规则与验证引擎沙箱）](https://knowlyr.com/envs/rubric/)：对比不同候选轨迹，查看 Rubric 命中明细、判分器自检结果和强化学习任务包结构。
+- **Website**: [knowlyr.com/en/](https://knowlyr.com/en/) · [中文官网 (knowlyr.com)](https://knowlyr.com/)
+- **Enterprise Partnerships & De-Identification**: [knowlyr.com/en/enterprise.html](https://knowlyr.com/en/enterprise.html) · [中文企业合作页](https://knowlyr.com/enterprise.html)
+- **Book a 30-Min Technical Call**: [knowlyr.com/en/kai](https://knowlyr.com/en/kai) · [中文预约 (/kai)](https://knowlyr.com/kai)
+- **Pilot Scoping & Inquiries**: [knowlyr.com/en/contact.html?topic=pilot](https://knowlyr.com/en/contact.html?topic=pilot) · `k@knowlyr.com`
 
-## 开源工具
+---
 
-完整介绍见 [Knowlyr 开源项目页](https://knowlyr.com/opensource/)。
+## Live Research & Interactive Sandboxes
 
-| 项目 | 官网页 | 用途 |
-| --- | --- | --- |
-| [knowlyr-gym](https://github.com/knowlyr/knowlyr-gym) | [介绍](https://knowlyr.com/opensource/knowlyr-gym.html) | 面向 LLM 智能体的强化学习框架，提供 MDP 环境、过程奖励及 SFT/DPO/GRPO 训练。 |
-| [model-audit](https://github.com/knowlyr/model-audit) | [介绍](https://knowlyr.com/opensource/model-audit.html) | 通过行为探测、文体特征和表征相似度检测模型蒸馏并识别模型指纹。 |
-| [ensoul](https://github.com/knowlyr/ensoul) | [介绍](https://knowlyr.com/opensource/ensoul.html) | 为 AI 员工提供身份、记忆和决策推理功能的框架。 |
-| [data-synth](https://github.com/knowlyr/data-synth) | [介绍](https://knowlyr.com/opensource/data-synth.html) | 生成 LLM 合成数据，支持模板识别、Schema 校验和质量与多样性优化。 |
-| [data-recipe](https://github.com/knowlyr/data-recipe) | [介绍](https://knowlyr.com/opensource/data-recipe.html) | 对数据集进行逆向分析，并辅助估算数据生产的成本。 |
-| [data-label](https://github.com/knowlyr/data-label) | [介绍](https://knowlyr.com/opensource/data-label.html) | 数据标注框架，支持 LLM 预标注、标注一致性分析和离线 HTML 标注界面。 |
-| [data-check](https://github.com/knowlyr/data-check) | [介绍](https://knowlyr.com/opensource/data-check.html) | 用可组合规则检查 LLM 数据质量，支持异常检测和自动修复。 |
-| [knowlyr-theme](https://github.com/knowlyr/knowlyr-theme) | — | VS Code 配色主题，提供浅色和深色两种模式。 |
-| [ai-dataset-radar](https://github.com/knowlyr/ai-dataset-radar) | [介绍](https://knowlyr.com/opensource/ai-dataset-radar.html) | 从多个来源增量跟踪 AI 训练数据领域的动态，并检测异常变化。 |
+- [**90-Second Rubric & Grader Blind-Test Sandbox**](https://knowlyr.com/en/envs/rubric/) ([中文](https://knowlyr.com/envs/rubric/)): Compare three synthetic trajectories (reference anchor, reward-hack shortcut, borderline partial credit) across provenance rubrics, four grader self-checks, and downloadable [synthetic Harbor preview (.tar.gz)](https://knowlyr.com/envs/rubric/samples/sim-legal-yx-b-0920-harbor.tar.gz).
+- [**Simulated Legal Desktop**](https://knowlyr.com/en/envs/legal/) ([中文](https://knowlyr.com/envs/legal/)): Browser-based multi-app legal workspace (messages, mail, files, registry, filing desk) with 7 deterministic action assertions.
+- [**Data Half-Life Observatory**](https://knowlyr.com/en/insights/) ([中文](https://knowlyr.com/insights/)): Live tracking of benchmark saturation timelines, 4PL IRT slopes, pass¹ → pass⁴ decay, and weekly AI data intelligence briefs.
+- [**Observatory Methodology & Source Licenses**](https://knowlyr.com/en/insights/methodology/) ([中文](https://knowlyr.com/insights/methodology/)): Unified 70% saturation threshold, right-censored Kaplan-Meier estimation, sensitivity controls, and per-source upstream license disclosures.
+
+---
+
+## Open-Source Protocol Stack (MIT · 8 Core Projects · 130 MCP Tools)
+
+Full interactive 130-tool MCP directory and one-click client config generator: **[knowlyr.com/en/opensource/](https://knowlyr.com/en/opensource/)** ([中文开源页](https://knowlyr.com/opensource/)).
+
+| Repository | Layer | Docs | Summary |
+| --- | --- | --- | --- |
+| [**ai-dataset-radar**](https://github.com/knowlyr/ai-dataset-radar) | Research | [Docs](https://knowlyr.com/en/opensource/ai-dataset-radar.html) | Multi-source async research signal fusion and 70% benchmark saturation tracking engine (19 MCP tools). |
+| [**data-recipe**](https://github.com/knowlyr/data-recipe) | Analysis | [Docs](https://knowlyr.com/en/opensource/data-recipe.html) | AI dataset schema, rubric extraction (`extract_rubrics`), methodology and cost analysis framework generating 23+ structured docs (12 MCP tools). |
+| [**data-synth**](https://github.com/knowlyr/data-synth) | Production | [Docs](https://knowlyr.com/en/opensource/data-synth.html) | Multi-strategy LLM data synthesis engine for expert-led seed evolution, schema validation, and semantic deduplication (9 MCP tools). |
+| [**data-label**](https://github.com/knowlyr/data-label) | Production | [Docs](https://knowlyr.com/en/opensource/data-label.html) | Domain-expert blind review and offline HTML labeling framework with Kappa/Alpha IAA and conflict adjudication (12 MCP tools). |
+| [**data-check**](https://github.com/knowlyr/data-check) | Quality | [Docs](https://knowlyr.com/en/opensource/data-check.html) | Four-dimensional data quality validation with train/test leakage checks (`check_leakage`), drift detection, and auto-fix pipelines (11 MCP tools). |
+| [**model-audit**](https://github.com/knowlyr/model-audit) | Auditing | [Docs](https://knowlyr.com/en/opensource/model-audit.html) | Statistical forensics for distillation detection and training/eval memorization auditing (`audit_memorization`) (8 MCP tools). |
+| [**knowlyr-gym**](https://github.com/knowlyr/knowlyr-gym) | RL | [Docs](https://knowlyr.com/en/opensource/knowlyr-gym.html) | Gymnasium-style verifiable RL training framework with isolated sandboxes, three-layer process rewards (PRM), and SFT / DPO / GRPO support (19 MCP tools). |
+| [**ensoul**](https://github.com/knowlyr/ensoul) | Runtime & Memory | [Docs](https://knowlyr.com/en/opensource/ensoul.html) | Open-source AI agent collaboration runtime with versioned Soul identity, 16-module persistent memory, and 9 dialectical deliberation modes (40 MCP tools). |
+
+### Developer Experience
+
+- [**knowlyr-theme**](https://github.com/knowlyr/knowlyr-theme): Pro-human light & dark color theme for VS Code (warm syntax, brand teal).
+
+---
+
+## 中文简介
+
+[**集识光年（Knowlyr）**](https://knowlyr.com/) 致力于构建 AI 时代的人类判断基础设施，旗下独立研究机构为 [**八分之七实验室（Seven Eighths Lab）**](https://knowlyrlab.com/)。我们通过数据半衰期预测锚定未饱和前沿，依托「规则与隔离验证引擎」与 Silt 组织上下文层，将真实企业数据与专家工作流转化为出处可查的 Rubric、隔离 RL 训练环境与私有前沿评测。
+
+- **在线体验与研究**：[90 秒 Rubric 盲测沙箱](https://knowlyr.com/envs/rubric/) · [模拟律师电脑](https://knowlyr.com/envs/legal/) · [数据半衰期观测台](https://knowlyr.com/insights/) · [开源生态（8 仓 · 130 MCP）](https://knowlyr.com/opensource/)
+- **合作与预约**：[真实企业合作与合规脱敏](https://knowlyr.com/enterprise.html) · [发起 1–2 周原型](https://knowlyr.com/contact.html?topic=pilot) · [直接预约 30 分钟沟通（/kai）](https://knowlyr.com/kai)
